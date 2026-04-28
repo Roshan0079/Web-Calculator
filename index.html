@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Web Calculator | Modern UI</title>
+</head>
+
+<body>
+    <div class="calculator-wrapper">
+        <form>
+            <table>
+                <tr class="row1">
+                    <th colspan="3">Digital Calculator</th>
+                </tr>
+                <tr class="row2">
+                    <td colspan="3">
+                        <input type="number" placeholder="0" id="num1">
+                    </td>
+                </tr>
+
+                <tr class="row3">
+                    <td colspan="3">
+                        <input type="number" placeholder="0" id="num2">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3">
+                        <div id="result">0</div>
+                    </td>
+                </tr>
+                <tr class="row4">
+                    <td><button type="button" onClick="add()">Add (+)</button></td>
+                    <td><button type="button" onClick="sub()">Sub (-)</button></td>
+                    <td><button type="button" onClick="multiply()">Mult (*)</button></td>
+                </tr>
+
+                <tr class="row5">
+                    <td><button type="button" onClick="div()">Div (/)</button></td>
+                    <td><button type="button" onClick="sqrt()">Sqrt (√)</button></td>
+                    <td><button type="button" onClick="mod()">Mod (%)</button></td>
+                </tr>
+
+                <tr class="row6">
+                    <td><button type="button" onClick="xpow2()">x²</button></td>
+                    <td><button type="button" onClick="xpow3()">x³</button></td>
+                    <td><button type="button" onClick="xpowy()">xⁿ</button></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
